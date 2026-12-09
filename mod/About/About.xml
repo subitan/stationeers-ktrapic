@@ -2,13 +2,15 @@
   <Name>KTrapIC - Kotlin to IC10 Compiler</Name>
   <Author>Christian Jackson-Gruber</Author>
   <ModID>com.github.subitan.stationeers-ktrapic</ModID>
-  <Version>0.1.2</Version>
+  <Version>0.1.3</Version>
   <Description>
 Program IC10 chips in Kotlin. KTrapIC adds a "Kotlin" language to the IC10 Editor mod: write a program against typed devices, batches and slots, see the IC10 it compiles to as you type, and export it to the chip as IC10. The Kotlin source is kept with the chip, so it opens as Kotlin again.
 
 - Save-compatible: chips run plain IC10, so removing the mod leaves them working
 - Highlighting, a live IC10 preview with compile errors, and size and register counts
 - The IC10 lines of the line you're on are highlighted in the preview
+- Completion as you type, which finds devices by their in-game names too: type Stirling and accept Generator.StirlingEngine
+- A device written without its family, such as StirlingEngine, gets a compile error that names the family member it may mean
 - A program that starts with @file:Compact compiles with labels resolved to line numbers, to save lines
 
 On first use the mod downloads the compiler and a Java runtime for it (about 110 MB) from the project's GitHub release.
